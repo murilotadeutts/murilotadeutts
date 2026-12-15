@@ -1,6 +1,6 @@
 # Olá, eu sou o Murilo 👋
 
-Bioinformata em formação, com foco em **genômica médica**: análise de variantes germinativas e somáticas, do sequenciamento ao laudo. Pós-graduando em **Bioinformática Aplicada à Genômica Médica** no Hospital Israelita Albert Einstein (2026).
+Biólogo e bioinformata em formação, com foco em **genômica médica**: análise de variantes germinativas e somáticas, do sequenciamento ao laudo. Pós-graduando em **Bioinformática Aplicada à Genômica Médica** no Hospital Israelita Albert Einstein (2026).
 
 ## Projetos
 
